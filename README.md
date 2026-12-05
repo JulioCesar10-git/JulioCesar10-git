@@ -27,7 +27,7 @@
     <td><img src="https://skillicons.dev/icons?i=flutter" /></td>
   </tr>
   <tr>
-    <td><b>Tecnologías complementarias:</b></td>
+    <td><b>Wireframes:</b></td>
     <td><img src="https://skillicons.dev/icons?i=figma" /></td>
   </tr>
   <tr>
