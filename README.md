@@ -4,7 +4,7 @@
 ---
 
 ## Lenguajes y Herramientas:
-<div aling="center">
+<div align="center">
     <table>
     <tr>
         <td><b>Backend:</b></td>
