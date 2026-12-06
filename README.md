@@ -3,7 +3,8 @@
 
 ---
 
-## Lenguajes y Herramientas:
+<h2 align="center">Lenguajes y Herramientas</h2>
+
 <div align="center">
     <table>
     <tr>
