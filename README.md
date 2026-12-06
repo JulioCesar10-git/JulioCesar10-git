@@ -14,7 +14,10 @@
   </tr>
   <tr>
     <td><b>Frontend:</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter" />
+      <img src="https://github.com/flet-dev.png" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <td><b>Database:</b></td>
@@ -37,6 +40,22 @@
     <td><img src="https://skillicons.dev/icons?i=windows,ubuntu" /></td>
   </tr>
 </table>
+
+</div>
+
+---
+
+<h2 align="center">Certificaciones</h2>
+
+<div align="center">
+
+<a href="https://www.coursera.org/account/accomplishments/verify/10HQX9ZFMVUP">
+  <img src="https://img.shields.io/badge/Getting_Started_with_Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+</a>
+<br>
+<a href="https://www.coursera.org/account/accomplishments/verify/543F3FMQ4J1R">
+  <img src="https://img.shields.io/badge/Functions,_Methods,_and_Interfaces_in_Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+</a>
 
 </div>
 
