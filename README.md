@@ -66,11 +66,11 @@
 <div align="center">
 
 <a href="https://www.coursera.org/account/accomplishments/verify/10HQX9ZFMVUP">
-  <img src="https://img.shields.io/badge/Getting_Started_with_Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+  <img src="https://img.shields.io/badge/Getting%20Started%20with%20Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
 </a>
 <br>
 <a href="https://www.coursera.org/account/accomplishments/verify/543F3FMQ4J1R">
-  <img src="https://img.shields.io/badge/Functions,_Methods,_and_Interfaces_in_Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+    <img src="https://img.shields.io/badge/Functions%2C%20Methods%2C%20and%20Interfaces%20in%20Go-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
 </a>
 
 </div>
